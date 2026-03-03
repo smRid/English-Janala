@@ -1,2 +1,2 @@
 # English-Janala
-Programming hero practice porject
+Programming hero practice project
